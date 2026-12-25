@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm ReyanshKurda7688
 
-<!--
-**ReyanshKurda7688/ReyanshKurda7688** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · Rust & WebAssembly
 
-Here are some ideas to get you started:
+**Tech I use:** Perl, TypeScript & React, Python & Flask, Scala, R, Lua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Away from the keyboard:** Loves bug bounties and sketching. Usually outside when the weather cooperates.
+
+**Spoken languages:** Native Croatian, conversational English
+
+**Quick intro:** Creative coder · Rust & WebAssembly.
+
+That's all for now — have a great day.
